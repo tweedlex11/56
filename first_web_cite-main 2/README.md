@@ -88,5 +88,5 @@ git clone https://github.com/VladMakhun/first_web_cite.git
 ---
 
 ## 👨‍💻 Автор
-**Махун Владислав**  
+Павлеко Іван
 Студент Front-End розробки
