@@ -74,8 +74,6 @@ first_web_cite/
 ###  Варіант (найпростіший)
 1. Завантажити репозиторій:
 
-git clone https://github.com/VladMakhun/first_web_cite.git
-
 
 ---
 
